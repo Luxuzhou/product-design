@@ -89,7 +89,7 @@ const PermissionMatrix: React.FC<PermissionMatrixProps> = ({
   /** 保存 */
   const handleSave = useCallback(() => {
     onSave?.(modules);
-    message.success('权限配置已保存');
+    message.success('更改已保存');
   }, [modules, onSave]);
 
   /** 表格列定义 */
@@ -181,7 +181,7 @@ const PermissionMatrix: React.FC<PermissionMatrixProps> = ({
               disabled={!hasChanges}
               onClick={handleSave}
             >
-              保存配置
+              保存更改
             </Button>
           </div>
         </div>
