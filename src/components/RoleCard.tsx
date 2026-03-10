@@ -28,7 +28,7 @@ const RoleCard: React.FC<RoleCardProps> = ({ role, onClick }) => {
       style={{
         flex: 1,
         background: '#FFFFFF',
-        borderRadius: 8,
+        borderRadius: 12,
         border: '1px solid #D9D9D9',
         padding: 24,
         cursor: 'pointer',
